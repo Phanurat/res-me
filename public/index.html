@@ -1,45 +1,260 @@
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  
-  <!-- SEO Meta Tags -->
-  <title>Portfolio - Phanurat Chakkranukoonkit | DevOps & Blockchain Developer</title>
-  <meta name="description" content="Portfolio ของ ภาณุรัตน์ จักรานุกูลกิจ เชี่ยวชาญด้าน DevOps, AI Developer, Blockchain และ Web3" />
-  <meta name="keywords" content="Phanurat Chakkranukoonkit, DevOps, AI Developer, Blockchain, Web3, Portfolio, Developer Thailand" />
-  <meta name="author" content="Phanurat Chakkranukoonkit" />
-  
-  <!-- Open Graph (สำหรับแชร์ลง Social Media) -->
-  <meta property="og:title" content="Portfolio - Phanurat Chakkranukoonkit" />
-  <meta property="og:description" content="DevOps | AI Developer | Blockchain | Web3 Specialist" />
-  <meta property="og:type" content="website" />
-  
-  <link rel="stylesheet" href="css/style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phextronx | Secure Sandbox & Analysis Infrastructure for Security Research</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Phextronx provides high-performance, non-persistent, and hardware-accelerated analysis sandboxes designed for reverse engineering, malware analysis, and security research.">
+    <meta name="keywords"
+        content="Cloud Sandbox, Reverse Engineering Sandbox, Malware Analysis Infrastructure, Security Research Lab, Isolated Analysis Node, Binary Analysis Environment, Red Team Infrastructure, Phextronx">
+    <meta name="author" content="Phextronx">
+
+    <!-- Open Graph Tags (สำหรับแชร์ Social Media) -->
+    <meta property="og:title" content="Phextronx | Secure Sandbox & Analysis Infrastructure">
+    <meta property="og:description"
+        content="Hardened infrastructure for reverse engineering, malware analysis, and security research. Execute with absolute isolation.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://phextronx.com">
+
+    <!-- Robots Tag (ช่วยให้ Google เข้ามาเก็บข้อมูล) -->
+    <meta name="robots" content="index, follow">
+    <style>
+        /* ตั้งค่าเริ่มต้นสำหรับทุกอุปกรณ์ */
+        :root {
+            --bg-dark: #050a14;
+            --card-bg: #0b1424;
+            --accent-blue: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        /* ปรับ Layout ให้เป็น Grid ที่ตอบสนองอัตโนมัติ */
+        .grid {
+            display: grid;
+            /* บนมือถือจะเป็น 1 คอลัมน์ บนจอใหญ่จะเป็น 3 คอลัมน์ */
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        /* Tablet (จอขนาดกลาง) */
+        @media (min-width: 768px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Desktop (จอขนาดใหญ่) */
+        @media (min-width: 1024px) {
+            .grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #1e293b;
+        }
+
+        /* ปรับปุ่มให้กดยากบนมือถือให้น้อยลงด้วยการขยายขนาด */
+        .btn-main {
+            display: inline-block;
+            padding: 15px 40px;
+            width: 100%;
+            /* สำหรับมือถือให้เต็มความกว้าง */
+            max-width: 300px;
+            /* สำหรับจอใหญ่จำกัดความกว้าง */
+            text-align: center;
+            text-decoration: none;
+            border: 2px solid var(--accent-blue);
+            color: var(--accent-blue);
+            cursor: pointer;
+        }
+
+        :root {
+            --bg-dark: #050a14;
+            --card-bg: #0b1424;
+            --accent-blue: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+        }
+
+        .highlight {
+            color: var(--accent-blue);
+        }
+
+        .btn-main {
+            background: transparent;
+            border: 2px solid var(--accent-blue);
+            color: var(--accent-blue);
+            padding: 15px 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+
+        .btn-main:hover {
+            background: var(--accent-blue);
+            color: #050a14;
+        }
+
+        /* Features */
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #1e293b;
+        }
+
+        h3 {
+            color: var(--accent-blue);
+            margin-top: 0;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
 </head>
+
 <body>
 
-  <!-- Header / Hero -->
-  <header>
-    <h1>Hello!! I'm Phanurat Chakkranukoonkit</h1>
-    <p>DevOps | AI Developer | Blockchain | Web3 Specialist</p>
-    <button class="neon-button" id="btn-aboutme">About Me</button>
-    <button class="neon-button" id="btn-work">Work Experience</button>
-    <button class="neon-button" id="btn-skills">Skills</button>
-    <button class="neon-button" id="btn-projects">My Project</button>
-    <button class="neon-button" id="btn-education">Education</button>
-    <button class="neon-button" id="btn-contact">Contact</button>
-  </header>
+    <header class="hero">
+        <h1>Phextronx <span class="highlight">Analysis Sandbox</span></h1>
+        <p style="color: var(--text-muted); font-size: 1.2rem;">Hardened infrastructure for Reverse Engineering and
+            Security Research.</p>
+        <button class="btn-main">Request Access to Node</button>
+    </header>
 
-  <div class="container">
-    <section id="about"></section>
-    <section id="works"></section>
-    <section id="skills"></section>
-    <section id="projects"></section>
-    <section id="education"></section>
-    <section id="contact"></section>
-  </div>
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 50px;">Precision-Engineered for Security Labs</h2>
 
-  <script src="javascript/script.js"></script>
+        <section id="pricing" style="max-width: 1000px; margin: 40px auto; padding: 20px;">
+            <h2 style="text-align: center; color: var(--accent-blue);">Analysis Node Pricing</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Research Node</h3>
+                    <div class="price">$19<span style="font-size: 1rem; color: var(--text-muted);">/mo</span></div>
+                    <ul>
+                        <li>✓ 2 vCPU / 4GB RAM</li>
+                        <li>✓ 50GB NVMe Storage</li>
+                        <li>✓ Basic Network Isolation</li>
+                        <li>✓ 2 Instant Snapshots</li>
+                    </ul>
+                    <button class="btn-main" style="width: 100%;">Select Node</button>
+                </div>
+
+                <div class="card" style="border: 2px solid var(--accent-blue);">
+                    <h3>Lab Pro</h3>
+                    <div class="price">$49<span style="font-size: 1rem; color: var(--text-muted);">/mo</span></div>
+                    <ul>
+                        <li>✓ 4 vCPU / 8GB RAM</li>
+                        <li>✓ 100GB NVMe Storage</li>
+                        <li>✓ Advanced Traffic Control</li>
+                        <li>✓ 5 Snapshot Slots + API Access</li>
+                    </ul>
+                    <button class="btn-main" style="width: 100%;">Get Started</button>
+                </div>
+
+                <div class="card">
+                    <h3>Enterprise Lab</h3>
+                    <div class="price">Custom</div>
+                    <ul>
+                        <li>✓ Dedicated High-Perf CPU</li>
+                        <li>✓ Unlimited Snapshots</li>
+                        <li>✓ Custom Network Topology</li>
+                        <li>✓ Priority Support & Deployment</li>
+                    </ul>
+                    <button class="btn-main" style="width: 100%;">Contact Sales</button>
+                </div>
+            </div>
+        </section>
+        <div class="grid">
+            <div class="card">
+                <h3>🛡️ Absolute Isolation</h3>
+                <p>Execute binaries in non-persistent, hardware-accelerated sandboxes. No risk of payload escape or
+                    persistent compromise.</p>
+            </div>
+            <div class="card">
+                <h3>🔄 Rapid Snapshots</h3>
+                <p>Perform multi-stage analysis with instant state restoration. Revert your environment to a clean slate
+                    in seconds.</p>
+            </div>
+            <div class="card">
+                <h3>📡 Traffic Control</h3>
+                <p>Simulate controlled network environments. Full egress filtering, packet interception, and DNS
+                    spoofing capabilities available.</p>
+            </div>
+            <div class="card">
+                <h3>🛠 Dev-Ready API</h3>
+                <p>Automate your analysis pipeline. Programmatically deploy, control, and terminate instances via
+                    Phextronx API.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>⚠️ <strong>Acceptable Use:</strong> Services are strictly provided for research, testing, and educational
+            purposes only.</p>
+        <p>Support: phanurat.ceo@phextronx.com</p>
+    </div>
+
 </body>
+
 </html>
